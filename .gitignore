@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+venv/
+
+models/reg_model.pkl
+models/clf_model.pkl
